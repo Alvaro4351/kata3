@@ -1,6 +1,6 @@
 package software.ulpgc.katas.ports;
 
-public class ServiceException extends RuntimeException{
+public abstract class ServiceException extends RuntimeException{
     protected ServiceException(String message){
         super(message);
     }
