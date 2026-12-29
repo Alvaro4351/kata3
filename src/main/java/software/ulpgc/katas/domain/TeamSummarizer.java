@@ -2,7 +2,7 @@ package software.ulpgc.katas.domain;
 
 import software.ulpgc.katas.domain.model.Driver;
 import software.ulpgc.katas.domain.model.GridSummary;
-import software.ulpgc.katas.domain.model.teamlineup;
+import software.ulpgc.katas.domain.model.Teamlineup;
 
 import java.util.*;
 import static java.util.stream.Collectors.groupingBy;
@@ -15,9 +15,9 @@ public class TeamSummarizer {
         return new GridSummary(drivers.size(), lineupsOf(drivers));
     }
 
-    private List<teamlineup> lineupsOf(List<Driver> drivers) {
+    private List<Teamlineup> lineupsOf(List<Driver> drivers) {
         return acronymsByTeam(drivers).entrySet().stream()
-                .map(entry -> new teamlineup(entry.getKey(), entry.getValue()) )
+                .map(entry -> new Teamlineup(entry.getKey(), entry.getValue()) )
                 .toList();
     }
 
