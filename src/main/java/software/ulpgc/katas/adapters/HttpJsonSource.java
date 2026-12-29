@@ -49,6 +49,7 @@ public class HttpJsonSource implements JsonSource {
     private String bodyOf(HttpResponse<String> response) {
         if (response.statusCode() != OK){
             throw new HttpStatusException(response.statusCode());
-        } return response.body();
+        }
+        return response.body();
     }
 }
