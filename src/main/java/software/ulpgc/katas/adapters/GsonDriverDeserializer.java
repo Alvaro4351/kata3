@@ -7,7 +7,6 @@ import software.ulpgc.katas.domain.model.Driver;
 
 import java.util.Arrays;
 import java.util.List;
-import java.util.Locale;
 import java.util.Optional;
 
 public class GsonDriverDeserializer implements DriverDeserializer{

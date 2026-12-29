@@ -11,7 +11,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 public class TeamSummarizer {
-    public GridSummary summary(List<Driver> drivers) {
+    public GridSummary summarize(List<Driver> drivers) {
         return new GridSummary(drivers.size(), lineupsOf(drivers));
     }
 
