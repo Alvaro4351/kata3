@@ -10,7 +10,6 @@ import software.ulpgc.katas.domain.model.GridSummary;
 import software.ulpgc.katas.ports.DriverReader;
 import software.ulpgc.katas.ports.ServiceException;
 
-import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
@@ -29,6 +28,7 @@ public class Main {
             List<Driver> drivers = driverReader().read();
             GridSummary summary = new TeamSummarizer().summarize(drivers);
             save(summary);
+            System.out.println("Summary saved in " + SUMMARY_FILE);
         } catch (ServiceException e){
             System.err.println(e.getMessage());
         } catch (IOException e){
