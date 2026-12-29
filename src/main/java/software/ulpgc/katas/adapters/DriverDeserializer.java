@@ -1,4 +1,8 @@
 package software.ulpgc.katas.adapters;
 
-public class DriverDeserializer {
+import software.ulpgc.katas.domain.model.Driver;
+import java.util.List;
+
+public interface DriverDeserializer {
+    List<Driver> deserialize(String json);
 }
