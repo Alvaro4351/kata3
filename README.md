@@ -16,6 +16,11 @@ The result is saved in `summary.json`, in the project root.
 
 To use a different URL, write it in Run > Edit Configurations > Program arguments. Without arguments, the program uses the OpenF1 URL shown below.
 
+If Maven is installed, it can also be run from a terminal:
+
+```
+mvn compile exec:java "-Dexec.mainClass=software.ulpgc.katas.Main"
+```
 
 ## Dependencies and JDK version
 
