@@ -1,0 +1,20 @@
+[
+  {
+    "driver_number": 1,
+    "full_name": "Max VERSTAPPEN",
+    "name_acronym": "VER",
+    "team_name": "Red Bull Racing"
+  },
+  {
+    "driver_number": 16,
+    "full_name": "Charles LECLERC",
+    "name_acronym": "LEC",
+    "team_name": "Ferrari"
+  },
+  {
+    "driver_number": 55,
+    "full_name": "Carlos SAINZ",
+    "name_acronym": "SAI",
+    "team_name": "Ferrari"
+  }
+]
