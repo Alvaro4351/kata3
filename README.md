@@ -129,7 +129,7 @@ The program was tested manually with these cases:
 
 ## Video
 
-
+https://youtu.be/YIBbiTzO_1g
 
 ## How the kata was repeated
 
